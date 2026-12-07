@@ -18,4 +18,5 @@ if type brew &>/dev/null; then
   fi
 fi
 
+[[ -f ~/.bashrc.local ]] && . ~/.bashrc.local
 [[ -f ~/.bashrc ]] && . ~/.bashrc
