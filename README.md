@@ -38,13 +38,3 @@ I use fcitx5 with some settings changed.
 ## Network manager
 
 If on Arch, add `NetworkManager` as an additional package and do NOT carry over the configuration from the install script if using it, as doing so will require extra changes to switch the network manager.
-
-## Claude Code
-
-To set up integration with Herdr, launch Claude Code at least once, then:
-
-```sh
-herdr integration install claude
-```
-
-This write a `SessionStart` hook into `.claude/settings.json` as part of the setup process. Try to avoid adding that hook when committing.

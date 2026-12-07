@@ -1,1 +1,0 @@
-@~/.claude/system-info.md
